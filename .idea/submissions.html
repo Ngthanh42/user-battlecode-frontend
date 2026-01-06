@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>CodeBattle Arena - Submissions</title>
+  <link rel="stylesheet" href="../css/styles.css"/>
+</head>
+<body>
+<div class="header">
+  <div class="container">
+    <div class="header-content">
+      <div class="logo">
+        <span class="logo-icon">⚔️</span>
+        <span class="logo-text">CODE<span class="highlight">BATTLE</span></span>
+      </div>
+
+      <div class="nav-tabs">
+        <a class="nav-tab" href="index.html">🎯 Nhiệm vụ</a>
+        <a class="nav-tab" href="project-archive.html">📦 Project Archive</a>
+        <a class="nav-tab active" href="submissions.html">🧾 Submissions</a>
+      </div>
+
+      <div class="user-info">
+        <div class="user-stats">
+          <span class="stat"><span>🏆</span><span class="stat-value" id="userLevel">Lvl 1</span></span>
+          <span class="stat"><span>⭐</span><span class="stat-value" id="userPoints">0</span></span>
+        </div>
+        <div class="user-avatar" id="userAvatar">👤</div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div class="container">
+  <div class="grid-3">
+    <!-- Submit box -->
+    <div class="panel">
+      <div class="panel-header">
+        <h2>🚀 NỘP BÀI</h2>
+        <button class="btn btn-mini" id="btnBackToProblem">↩ Quay lại</button>
+      </div>
+      <div class="panel-content">
+        <div class="stack">
+          <div style="flex:1;">
+            <div class="sub-meta"><b>Submit as:</b></div>
+            <select id="subAsUser"></select>
+          </div>
+          <div style="flex:1;">
+            <div class="sub-meta"><b>Comment as:</b></div>
+            <select id="commentAsUser"></select>
+          </div>
+        </div>
+
+        <div class="hr"></div>
+
+        <div class="sub-meta"><b>Chọn bài:</b></div>
+        <select id="subProblem"></select>
+
+        <div style="height:10px;"></div>
+
+        <div class="sub-meta"><b>Ngôn ngữ:</b></div>
+        <select id="subLang">
+          <option value="cpp">⚙️ C++</option>
+          <option value="python">🐍 Python</option>
+          <option value="javascript">📜 JavaScript</option>
+          <option value="java">☕ Java</option>
+        </select>
+
+        <div style="height:10px;"></div>
+
+        <div class="sub-meta"><b>Code:</b></div>
+        <textarea id="subCode" placeholder="// Dán code của bạn ở đây..."></textarea>
+
+        <div class="stack" style="margin-top:10px;">
+          <input id="fileInput" type="file" accept=".txt,.cpp,.py,.js,.java" style="padding:10px;"/>
+        </div>
+
+        <div class="stack" style="margin-top:10px;">
+          <button class="btn btn-mini" id="btnLoadFile">📎 Nạp file</button>
+          <button class="btn btn-mini" id="btnRunCode">▶️ Chạy thử</button>
+          <button class="btn btn-mini btn-ok" id="btnSubmitCode">🚀 Submit</button>
+          <button class="btn btn-mini btn-danger" id="btnSubClear">🗑️ Xóa</button>
+        </div>
+
+        <div class="hr"></div>
+        <div id="runResult" class="sub-meta"></div>
+      </div>
+    </div>
+
+    <!-- Submissions list -->
+    <div class="panel">
+      <div class="panel-header">
+        <h2>🧾 DANH SÁCH BÀI NỘP</h2>
+      </div>
+      <div class="panel-content">
+        <div id="subList" class="problem-list"></div>
+      </div>
+    </div>
+
+    <!-- Detail + comments -->
+    <div class="panel">
+      <div class="panel-header">
+        <h2>💬 CHI TIẾT & BÌNH LUẬN</h2>
+      </div>
+      <div class="panel-content">
+        <div id="subDetail"></div>
+
+        <div id="commentBox" style="display:none; margin-top:14px;">
+          <div class="hr"></div>
+          <div class="sub-meta"><b>Thêm bình luận:</b></div>
+          <textarea id="commentInput" placeholder="Viết bình luận... (sai ở đâu, nên sửa gì, tối ưu gì...)"></textarea>
+          <div class="stack" style="margin-top:10px;">
+            <button class="btn btn-mini btn-ok" id="btnPostComment">💬 Đăng bình luận</button>
+          </div>
+
+          <div class="hr"></div>
+          <div id="commentList" class="problem-list" style="gap:12px;"></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<script src="../js/data.js"></script>
+<script src="../js/submissions.js"></script>
+</body>
+</html>

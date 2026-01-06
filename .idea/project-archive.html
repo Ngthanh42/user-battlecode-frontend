@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8"/>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+    <title>CodeBattle Arena - Project Archive</title>
+    <link rel="stylesheet" href="../css/styles.css"/>
+</head>
+<body>
+<div class="header">
+    <div class="container">
+        <div class="header-content">
+            <div class="logo">
+                <span class="logo-icon">⚔️</span>
+                <span class="logo-text">CODE<span class="highlight">BATTLE</span></span>
+            </div>
+
+            <div class="nav-tabs">
+                <a class="nav-tab" href="index.html">🎯 Nhiệm vụ</a>
+                <a class="nav-tab active" href="project-archive.html">📦 Project Archive</a>
+                <a class="nav-tab" href="submissions.html">🧾 Submissions</a>
+            </div>
+
+            <div class="user-info">
+                <div class="user-stats">
+                    <span class="stat"><span>🏆</span><span class="stat-value" id="userLevel">Lvl 1</span></span>
+                    <span class="stat"><span>⭐</span><span class="stat-value" id="userPoints">0</span></span>
+                </div>
+                <div class="user-avatar" id="userAvatar">👤</div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div class="container">
+    <div class="grid-2">
+        <!-- Playground -->
+        <div class="panel">
+            <div class="panel-header">
+                <h2>🎨 SÂN CHƠI</h2>
+                <div class="stack">
+                    <select id="playLang" style="width: 160px;">
+                        <option value="cpp">⚙️ C++</option>
+                        <option value="python">🐍 Python</option>
+                        <option value="javascript">📜 JavaScript</option>
+                        <option value="java">☕ Java</option>
+                    </select>
+                    <button class="btn btn-mini" id="btnRunPlay">▶️ Chạy</button>
+                    <button class="btn btn-mini btn-ok" id="btnSavePlay">💾 Lưu</button>
+                </div>
+            </div>
+            <div class="panel-content">
+                <div class="stack" style="margin-bottom:10px; color: rgba(255,255,255,0.75);">
+                    <span class="badge">Note</span>
+                    Viết code tự do, chạy demo, lưu lại snippet.
+                </div>
+
+                <textarea id="playCode" placeholder="// Viết code tự do ở đây..."></textarea>
+                <div class="hr"></div>
+                <div id="playResult" class="sub-meta"></div>
+
+                <div class="hr"></div>
+                <h3 style="color:#00d4ff; margin-bottom:10px;">💾 Snippet đã lưu</h3>
+                <div id="savedPlayList" class="problem-list"></div>
+            </div>
+        </div>
+
+        <!-- My Challenges -->
+        <div class="panel">
+            <div class="panel-header">
+                <h2>📝 THỬ THÁCH CỦA TÔI</h2>
+                <button class="btn btn-mini btn-ok" id="btnToggleCreate">➕ Tạo mới</button>
+            </div>
+            <div class="panel-content">
+                <div id="createForm" style="display:none;">
+                    <div class="stack" style="margin-bottom:10px;">
+                        <span class="badge">Tạo thử thách</span>
+                        <span class="sub-meta">Thử thách của bạn sẽ hiện ở trang Nhiệm vụ.</span>
+                    </div>
+
+                    <div class="hr"></div>
+
+                    <label class="sub-meta"><b>Tên:</b></label>
+                    <input id="cTitle" placeholder="VD: Tìm số lớn nhất trong mảng"/>
+
+                    <div style="height:10px;"></div>
+
+                    <label class="sub-meta"><b>Độ khó:</b></label>
+                    <select id="cDiff">
+                        <option value="easy">Dễ</option>
+                        <option value="medium">Vừa</option>
+                        <option value="hard">Khó</option>
+                    </select>
+
+                    <div style="height:10px;"></div>
+
+                    <label class="sub-meta"><b>Mô tả:</b></label>
+                    <textarea id="cDesc" placeholder="Mô tả bài toán..."></textarea>
+
+                    <div style="height:10px;"></div>
+
+                    <label class="sub-meta"><b>Ví dụ (Input | Output | Giải thích - mỗi dòng):</b></label>
+                    <textarea id="cEx" placeholder="Input: ...&#10;Output: ...&#10;Explanation: ..."></textarea>
+
+                    <div style="height:10px;"></div>
+
+                    <label class="sub-meta"><b>Điểm:</b></label>
+                    <input id="cPts" type="number" value="100" min="50" max="500"/>
+
+                    <div class="hr"></div>
+
+                    <div class="stack">
+                        <button class="btn btn-ok" id="btnCreate">🚀 Tạo</button>
+                        <button class="btn btn-danger" id="btnCancel">❌ Hủy</button>
+                    </div>
+
+                    <div class="hr"></div>
+                </div>
+
+                <div id="myChallenges" class="problem-list"></div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<script src="../js/data.js"></script>
+<script src="../js/archive.js"></script>
+</body>
+</html>

@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>CodeBattle Arena - Nhiệm vụ</title>
+  <link rel="stylesheet" href="../css/styles.css">
+</head>
+<body>
+<div class="header">
+  <div class="container">
+    <div class="header-content">
+      <div class="logo">
+        <span class="logo-icon">⚔️</span>
+        <span class="logo-text">CODE<span class="highlight">BATTLE</span></span>
+      </div>
+
+      <div class="nav-tabs">
+        <a class="nav-tab active" href="index.html">🎯 Nhiệm vụ</a>
+        <a class="nav-tab" href="project-archive.html">📦 Project Archive</a>
+        <a class="nav-tab" href="submissions.html">🧾 Submissions</a>
+      </div>
+
+      <div class="user-info">
+        <div class="user-stats">
+          <span class="stat"><span>🏆</span><span class="stat-value" id="userLevel">Lvl 1</span></span>
+          <span class="stat"><span>⭐</span><span class="stat-value" id="userPoints">0</span></span>
+        </div>
+        <div class="user-avatar" id="userAvatar">👤</div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div class="container">
+  <div class="grid-2">
+    <div class="panel">
+      <div class="panel-header">
+        <h2>⚡ NHIỆM VỤ</h2>
+        <div class="filter-tabs">
+          <button class="filter-btn active" data-filter="all">Tất cả</button>
+          <button class="filter-btn" data-filter="easy">Dễ</button>
+          <button class="filter-btn" data-filter="medium">Vừa</button>
+          <button class="filter-btn" data-filter="hard">Khó</button>
+        </div>
+      </div>
+      <div class="panel-content">
+        <div id="problemList" class="problem-list"></div>
+      </div>
+    </div>
+
+    <div class="panel">
+      <div class="panel-header">
+        <h2>📜 CHI TIẾT</h2>
+        <button class="btn btn-mini" id="btnGoSubmissions">🧾 Xem bài nộp</button>
+      </div>
+      <div class="panel-content">
+        <div id="problemDetail">
+          <div class="empty-state">
+            <div class="empty-icon">🎯</div>
+            <p>Chọn một nhiệm vụ để bắt đầu!</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="panel" style="margin-top:18px;">
+    <div class="panel-header">
+      <h2>✅ Gợi ý nhanh</h2>
+    </div>
+    <div class="panel-content">
+      <div class="stack">
+        <span class="badge">Tip</span>
+        <span style="color: rgba(255,255,255,0.75);">
+            Bấm “🧾 Xem bài nộp” để sang trang Submissions, nộp code và bình luận kiểu OJ.
+          </span>
+      </div>
+    </div>
+  </div>
+</div>
+
+<script src="../js/data.js"></script>
+<script src="../js/index.js"></script>
+</body>
+</html>
